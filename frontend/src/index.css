@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f4f6; color: #1f2937; }
+.container { max-width: 900px; margin: auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.card { background: #fff; padding: 16px; border-radius: 10px; box-shadow: 0 1px 4px #0002; margin-bottom: 16px; overflow-wrap: anywhere; }
+form { display: flex; flex-direction: column; gap: 10px; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.row > input, .row > select { flex: 1; min-width: 150px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+.secondary { background: #6b7280; }
+.danger { background: #dc2626; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.summary strong { display: block; font-size: 1.5rem; }
+.Income { color: #16a34a; } .Expense { color: #dc2626; }
+.error { color: #dc2626; }
+.banner { background: #fee2e2; padding: 10px; border-radius: 6px; }
